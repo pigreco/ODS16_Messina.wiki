@@ -1,0 +1,25 @@
+# dai dati alle mappe
+
+## relatori: Andrea Borruso (@aborruso), Totò Fiandaca (@pigreco)
+
+
+##**idea: come utilizzare gli `opendata` con `QGIS`**
+
+Partendo dagli shapefile ISTAT individuare i comuni capoluoghi di provincia, tematizzarli e creare una mappa ed un atlante.
+
+- Utilizzeremo gli `shapefile` dei tre livelli amministrativi italiani (regioni, province e comuni) scaricati dal sito ISTAT [qui](http://www.istat.it/it/archivio/124086).
+
+- scaricheremo i dati (alfanumerici) sulle province italiane dal sito [qui] (http://www.comuni-italiani.it/province.html) utilizzando il sito web [qui] (https://www.import.io/).
+
+## progetto QGIS
+
+- importare i dati in QGIS (shapefile, vettori, tabelle);
+- applicare un `filtro` per limitare i dati;
+- creare un file csv con i dati delle province;
+- realizzare un `join` tra comuni e province.csv;
+- realizzare una `relazione` tra le province e i comuni (vettori);
+- tematizzare;
+- creare una stampa con il compositore di stampe;
+- creare una atlante con il compositore di stampe;
+
+
