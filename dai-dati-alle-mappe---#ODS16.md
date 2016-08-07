@@ -19,7 +19,7 @@ Partendo dagli shapefile ISTAT individuare i comuni capoluoghi di provincia, tem
 - come creare un file `csv` e `csvt` con i dati delle province;
 - come realizzare un `join` tra comuni e province.csv;
 - come realizzare una `relazione` tra le province e i comuni (vettori);
-- come tematizzare;
+- come tematizzare e etichettare (la nuova Style Dock di QGIS 2.16);
 - come creare una `stampa` con il compositore di stampe;
 - come creare una `atlante` con il compositore di stampe;
 
