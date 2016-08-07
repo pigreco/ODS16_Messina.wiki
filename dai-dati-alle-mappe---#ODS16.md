@@ -20,7 +20,7 @@ Partendo dagli shapefile ISTAT individuare i comuni capoluoghi di provincia, tem
 - realizzare un `join` tra comuni e province.csv;
 - realizzare una `relazione` tra le province e i comuni (vettori);
 - tematizzare;
-- creare una stampa con il compositore di stampe;
-- creare una atlante con il compositore di stampe;
+- creare una `stampa` con il compositore di stampe;
+- creare una `atlante` con il compositore di stampe;
 
 
