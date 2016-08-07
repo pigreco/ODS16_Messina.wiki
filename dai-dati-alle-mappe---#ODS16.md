@@ -13,14 +13,14 @@ Partendo dagli shapefile ISTAT individuare i comuni capoluoghi di provincia, tem
 
 ## progetto QGIS
 
-- importare i dati in QGIS (shapefile, vettori, tabelle);
-- creare un db `SpatiaLite` e importare i dati utilizzando QGIS;
-- applicare un `filtro` per limitare i dati;
-- creare un file `csv` e `csvt` con i dati delle province;
-- realizzare un `join` tra comuni e province.csv;
-- realizzare una `relazione` tra le province e i comuni (vettori);
-- tematizzare;
-- creare una `stampa` con il compositore di stampe;
-- creare una `atlante` con il compositore di stampe;
+- come importare i dati in QGIS (shapefile, vettori, tabelle);
+- come creare un db `SpatiaLite` e importare i dati utilizzando QGIS;
+- come applicare un `filtro` per limitare i dati;
+- come creare un file `csv` e `csvt` con i dati delle province;
+- come realizzare un `join` tra comuni e province.csv;
+- come realizzare una `relazione` tra le province e i comuni (vettori);
+- come tematizzare;
+- come creare una `stampa` con il compositore di stampe;
+- come creare una `atlante` con il compositore di stampe;
 
 
